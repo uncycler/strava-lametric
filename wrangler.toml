@@ -1,0 +1,16 @@
+name = "lametric-strava"
+main = "src/entry.py"
+compatibility_date = "2026-12-01"
+compatibility_flags = ["python_workers"]
+
+[vars]
+STRAVA_CLIENT_ID = "REPLACE_ME"   # from https://www.strava.com/settings/api
+
+# Create with: uv run pywrangler kv namespace create KV
+[[kv_namespaces]]
+binding = "KV"
+id = "REPLACE_ME"
+
+# Secrets (not in this file):
+#   uv run pywrangler secret put STRAVA_CLIENT_SECRET
+#   uv run pywrangler secret put APP_KEY      # any long random string

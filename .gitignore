@@ -1,0 +1,7 @@
+.venv/
+__pycache__/
+.wrangler/
+.dev.vars
+python_modules/
+node_modules/
+src/vendor/
