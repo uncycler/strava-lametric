@@ -58,6 +58,12 @@ class Default(WorkerEntrypoint):
         path = url.path.rstrip("/") or "/"
         origin = f"{url.scheme}://{url.netloc}"
 
+        missing = [n for n in ("APP_KEY", "STRAVA_CLIENT_ID", "STRAVA_CLIENT_SECRET")
+                   if not _str(getattr(self.env, n, None)) or getattr(self.env, n) == "REPLACE_ME"]
+        if missing:
+            print(f"Missing configuration: {', '.join(missing)}")
+            return _json(message_frames("Not configured"), 503)
+
         if path == "/frames":
             if not self._authorized(q.get("key")):
                 return _json(message_frames("Bad key"), 403)
