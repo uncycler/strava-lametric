@@ -4,7 +4,7 @@ compatibility_date = "2026-12-01"
 compatibility_flags = ["python_workers"]
 
 [vars]
-STRAVA_CLIENT_ID = "REPLACE_ME"   # from https://www.strava.com/settings/api
+STRAVA_CLIENT_ID = "234248"   # from https://www.strava.com/settings/api
 
 # Create with: uv run pywrangler kv namespace create KV
 [[kv_namespaces]]
