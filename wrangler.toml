@@ -9,7 +9,7 @@ STRAVA_CLIENT_ID = "REPLACE_ME"   # from https://www.strava.com/settings/api
 # Create with: uv run pywrangler kv namespace create KV
 [[kv_namespaces]]
 binding = "KV"
-id = "REPLACE_ME"
+id = "ece645a83f7346efa1ad7ff58be71358"
 
 # Secrets (not in this file):
 #   uv run pywrangler secret put STRAVA_CLIENT_SECRET
